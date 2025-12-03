@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Recipe Blog</title>
+</head>
+
+<body style="font-family:Arial, sans-serif; margin:0; background:#f9f6f2;">
+
+<!-- HEADER -->
+<div style="background:#ff7b00; padding:25px; text-align:center; color:white;">
+    <h1 style="margin:0; font-size:40px;">🍲 Delicious Recipes Blog</h1>
+    <p>Browse • Search • Rate • Submit Recipes</p>
+</div>
+
+<!-- SEARCH BAR -->
+<div style="padding:20px; text-align:center; background:#fff3e6;">
+    <input type="text" placeholder="Search recipes..." 
+           style="width:60%; padding:12px; border-radius:5px; border:1px solid #ccc; font-size:16px;">
+    <button style="padding:12px 20px; background:#ff7b00; color:white; border:none; border-radius:5px; cursor:pointer;">
+        Search
+    </button>
+</div>
+
+<!-- RECIPE SECTION -->
+<div style="padding:30px;">
+
+    <h2 style="text-align:center;">🍛 Popular Recipes</h2>
+
+    <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:30px; margin-top:25px;">
+
+        <!-- RECIPE CARD 1 -->
+        <div style="width:280px; background:white; border-radius:10px; box-shadow:0 0 10px #ddd; padding:15px;">
+            <img src="recipe1.jpg" style="width:100%; border-radius:10px;">
+            <h3>Spaghetti Carbonara</h3>
+            <p>Classic Italian pasta with eggs, cheese, pancetta & pepper.</p>
+            <p style="color:#ff9800; font-size:20px;">★★★★★</p>
+        </div>
+
+        <!-- RECIPE CARD 2 -->
+        <div style="width:280px; background:white; border-radius:10px; box-shadow:0 0 10px #ddd; padding:15px;">
+            <img src="recipe2.jpg" style="width:100%; border-radius:10px;">
+            <h3>Chicken Curry</h3>
+            <p>Spicy and creamy Indian-style chicken curry.</p>
+            <p style="color:#ff9800; font-size:20px;">★★★★☆</p>
+        </div>
+
+        <!-- RECIPE CARD 3 -->
+        <div style="width:280px; background:white; border-radius:10px; box-shadow:0 0 10px #ddd; padding:15px;">
+            <img src="recipe3.jpg" style="width:100%; border-radius:10px;">
+            <h3>Chocolate Cake</h3>
+            <p>Rich, moist, and perfect for dessert lovers.</p>
+            <p style="color:#ff9800; font-size:20px;">★★★★★</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- USER SUBMISSION FORM -->
+<div style="padding:30px; background:#fff3e6;">
+    <h2 style="text-align:center;">📝 Submit Your Recipe</h2>
+
+    <form style="max-width:600px; margin:auto; background:white; padding:20px; border-radius:10px; box-shadow:0 0 10px #ccc;">
+
+        <label><b>Recipe Name:</b></label><br>
+        <input type="text" style="width:100%; padding:10px; border:1px solid #ccc; border-radius:5px;"><br><br>
+
+        <label><b>Ingredients:</b></label><br>
+        <textarea style="width:100%; height:80px; padding:10px; border:1px solid #ccc; border-radius:5px;"></textarea><br><br>
+
+        <label><b>Instructions:</b></label><br>
+        <textarea style="width:100%; height:120px; padding:10px; border:1px solid #ccc; border-radius:5px;"></textarea><br><br>
+
+        <label><b>Your Rating:</b></label><br>
+        <select style="width:100%; padding:10px; border-radius:5px; border:1px solid #ccc;">
+            <option>★★★★★</option>
+            <option>★★★★☆</option>
+            <option>★★★☆☆</option>
+            <option>★★☆☆☆</option>
+            <option>★☆☆☆☆</option>
+        </select><br><br>
+
+        <button style="padding:12px 20px; background:#ff7b00; color:white; border:none; border-radius:5px; cursor:pointer; width:100%;">
+            Submit Recipe
+        </button>
+
+    </form>
+</div>
+
+<!-- FOOTER -->
+<div style="background:#ff7b00; padding:20px; text-align:center; color:white; margin-top:20px;">
+    <p>© 2025 Delicious Recipes Blog | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
